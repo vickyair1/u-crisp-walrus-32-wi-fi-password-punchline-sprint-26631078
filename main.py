@@ -1,14 +1,16 @@
-"""Wi-Fi Password Punchline Sprint entry.
+"""Wi-Fi Password Punchline Sprint entry program.
 
-Writes the one-line joke to /output/entry.txt.
+Writes the single-line Wi-Fi password joke to /output/entry.txt.
 """
 
 from pathlib import Path
 
-JOKE = (
-    "I changed the Wi-Fi password, and for one glorious hour, "
-    "every phone, TV, and teenager in the house had to say please."
-)
+# Punchline choice: the payoff lands on the household having to ask politely,
+# so the setup stays plain and the final word carries the turn.
+_SETUP = "I changed the Wi-Fi password, and for one glorious hour, "
+_PAYOFF = "every phone, TV, and teenager in the house had to say please."
+
+JOKE = _SETUP + _PAYOFF
 
 
 def main() -> None:
